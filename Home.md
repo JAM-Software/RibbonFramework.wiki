@@ -4,7 +4,7 @@ This Delphi library allows Delphi developers to use of the Windows Ribbon Framew
 
 The [Windows Ribbon Framework](http://msdn.microsoft.com/en-us/library/dd371191(v=VS.85).aspx) is the new User Interface library introduced with Windows 7, but is also available for Vista users through the [Vista Platform Update](http://support.microsoft.com/kb/971644) (which is installed through regular Windows updates and so present on most Vista and Server 2008 machines). This library allows you to create ribbon applications similar to Office 2010. In fact, the WordPad and Paint accessories that ships with Windows 7 and later use the Ribbon framework, also the [Microsoft Movie Maker](http://windows.microsoft.com/en-us/windows-live/movie-maker) shipped with the Live Essentials Addon.
 
-![Screenshot](https://delphi-ribbon-framework.googlecode.com/svn/wiki/ribbon.gif)
+![Screenshot](https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_ribbon.gif)
 
 This had the advantage that your ribbon will always look and behave exactly as Microsoft intended it. This also makes it easier to take advantage of improvements that Microsoft will make to the Ribbon Framework in the future. A further advantage is that you can use this library in open source projects since it does not depend on commercial third party libraries.
 
