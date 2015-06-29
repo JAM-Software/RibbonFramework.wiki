@@ -50,22 +50,24 @@ Each image should be a 32-bit BMP image containing an Alpha channel. The Alpha c
 
 Every command should have at least one small and one large image (unless the command is only ever displayed in Large or in Small mode, in which case you can omit one of the images). The small image should be 16x16 pixels in size, and the large image should be 32x32 pixels in size. These images are used when Windows is running at the standard screen resolution of 96 dpi (dots per inch). When a user increases the screen resolution in Windows, these images will be scaled up, which can result in blurry edges and lower quality:
 
-![Screenshot](https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_image_96dpi.gif) ![Screenshot](https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_image_144dpi_bad.gif)
-
-&nbsp;&emsp;**96 dpi**&emsp;&emsp;  **144 dpi (150%)**
+| ![Screenshot](https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_image_96dpi.gif)  | ![Screenshot](https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_image_144dpi_bad.gif) |
+| :-------------: | :-------------: |
+| **96 dpi**  |  **144 dpi (150%)**  |
 
 To improve the quality at higher dpi settings, you can specify additional images for each command for different dpi settings. Common dpi settings are 96 dpi (default), 120 dpi (125%), 144 dpi (150%) and 192 dpi (200%). The image sizes for small and large images for these resolutions are:
-**DPI 	Small Image 	Large Image**
-96 dpi 	16x16 pixels 	32x32 pixels
-120 dpi 20x20 pixels 	40x40 pixels
-144 dpi 24x24 pixels 	48x48 pixels
-192 dpi 32x32 pixels   	64x64 pixels   
+
+|**DPI**| **Small Image** | **Large Image**|
+|:-----:|:---------------:|:--------------:|
+|96 dpi | 16x16 pixels | 32x32 pixels |
+|120 dpi| 20x20 pixels | 40x40 pixels |
+|144 dpi| 24x24 pixels | 48x48 pixels |
+|192 dpi| 32x32 pixels | 64x64 pixels |
 
 The WordPad template uses additional images for all these resolutions. As a result, the ribbon images will look better (sharper) in higher resolutions:
 
-![Screenshot](https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_image_144dpi_bad.gif) ![Screenshot](https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_image_144dpi_good.gif)
-
-**144 dpi with scaling** | **144 dpi with additional images**
+| ![Screenshot](https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_image_144dpi_bad.gif)  | ![Screenshot](https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_image_144dpi_good.gif) |
+| :-------------: | :-------------: |
+|**144 dpi with scaling** | **144 dpi with additional images** |
 
 **Important:** the ribbon will only show the higher resolution images if your Delphi application is High-DPI aware. By default, Delphi applications are not DPI aware. To make them DPI aware, you need to modify the application manifest. The easiest way to do this with the Ribbon Framework for Delphi is like this:
 
