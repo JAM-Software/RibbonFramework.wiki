@@ -122,4 +122,4 @@ We finish this section with some tips:
 
 ![Screenshot](https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_collapsed_groups.gif)
 
-Next: Designing Ribbon Views
+[Next: Designing Ribbon Views](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Designing-Ribbon-Views)
