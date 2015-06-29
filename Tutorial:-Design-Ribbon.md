@@ -20,8 +20,8 @@ When you click OK, the ribbon document will be generated and all resources (imag
 
 The main area of the screen is divided into 3 tabs:
 
-  * **Commands:** shows all the commands used by the ribbon. Commands are somewhat similar to Actions in Delphi. We will get to this in the next page.
-  * **Views:** the views used by the ribbon. A view is a visual representation of a set of commands. These views include the main ribbon as well as any context popups. Views will be explained in detail starting on the page Designing Ribbon Views.
+  * **Commands:** shows all the commands used by the ribbon. Commands are somewhat similar to Actions in Delphi. [We will get to this in the next page.](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Specify-Commands)
+  * **Views:** the views used by the ribbon. A view is a visual representation of a set of commands. These views include the main ribbon as well as any context popups. Views will be explained in detail starting on the page [Designing Ribbon Views.](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Designing-Ribbon-Views)
   * **XML Source:** the XML source of the ribbon document. This is a read-only view of the generated XML. You only need to access this tab if the ribbon compiler generates an error. The Ribbon Designer will try to keep you from generating invalid XML as much as possible. However, the ribbon compiler does more than checking for correctness of XML. Should the ribbon compiler generate errors, then you will see those in the message log at the bottom of the screen. You can use the line number information to locate the error in the XML Source view. See the [MSDN documentation](http://msdn.microsoft.com/en-us/library/dd316918(VS.85).aspx) for a description of the possible errors.
 
 ###Preview the Ribbon
@@ -48,4 +48,4 @@ Not bad for about a minute work. With the preview form, you can test the ribbon 
 
 Now, we will show you how this ribbon has been designed. Close the preview window and go to the next page...
 
-Next: Specifying Ribbon Commands
+[Next: Specifying Ribbon Commands] (https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Specify-Commands)
