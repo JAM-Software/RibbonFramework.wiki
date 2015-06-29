@@ -15,16 +15,16 @@ You should have downloaded and unpacked the "[Windows Ribbon Framework for Delph
 
 Now you are ready to start the tutorial, which involves the following steps:
 
-  * Design the ribbon using the Ribbon Designer.
-  * Specify Ribbon Commands.
-  * Designing Ribbon Views.
-  * Ribbon Tabs.
-  * Context Popups.
-  * Other Ribbon Features.
-  * Sizing & Scaling.  
-  * Integrating with Delphi.
-  * Executing Commands.
-  * Other Command Types.
-  * Working with Galleries.
+  * [Design the ribbon using the Ribbon Designer.](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Design-Ribbon)
+  * [Specify Ribbon Commands.](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Specify-Commands)
+  * [Designing Ribbon Views.](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Designing-Ribbon-Views)
+  * [Ribbon Tabs.](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Ribbon-Tabs)
+  * [Context Popups.](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Context-Popups)
+  * [Other Ribbon Features.](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Other-Ribbon-Features)
+  * [Sizing & Scaling.](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Sizing-&-Scaling)  
+  * [Integrating with Delphi.](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Integrating-with-Delphi)
+  * [Executing Commands.](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Executing-Commands)
+  * [Other Command Types.](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Other-Command-Types)
+  * [Working with Galleries.](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Working-with-Galleries)
 
-Next: Design the ribbon using the Ribbon Designer
+[Next: Design the ribbon using the Ribbon Designer.](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Design-Ribbon)
