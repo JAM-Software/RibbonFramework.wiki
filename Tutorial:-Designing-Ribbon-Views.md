@@ -36,4 +36,4 @@ A lot of elements in the tree share some common properties:
 
 We will start with designing the main ribbon Tabs of the WordPad sample first.
 
-Next: Ribbon Tabs
+[Next: Ribbon Tabs](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Ribbon-Tabs)
