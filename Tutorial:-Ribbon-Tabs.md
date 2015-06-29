@@ -8,7 +8,7 @@ A ribbon Tab host the ribbon Groups, which host the ribbon Controls. You can onl
 
 ##Groups
 <img align="left" src="https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_control_tab_group.gif">
-A ribbon Tab contains 1 or more groups. A Group contains the actual controls. A group has two additional properties: Size Definition and Custom Size Definition. In one of the following pages of this tutorial will go into the subject of sizing and scaling in detail.
+A ribbon Tab contains 1 or more groups. A Group contains the actual controls. A group has two additional properties: Size Definition and Custom Size Definition. In one of the following pages of this tutorial will go into the subject of [sizing and scaling](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Sizing-&-Scaling) in detail.
 <br><br>
 
 ##Buttons
@@ -125,4 +125,4 @@ The full-blown font control has these additional properties:
 
 With the main ribbon tabs completed, we will look next at Context Popups.
 
-Next: Context Popups	
+[Next: Context Popups](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Context-Popups)
