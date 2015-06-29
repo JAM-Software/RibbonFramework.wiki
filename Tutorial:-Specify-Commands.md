@@ -52,7 +52,7 @@ Every command should have at least one small and one large image (unless the com
 
 ![Screenshot](https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_image_96dpi.gif) ![Screenshot](https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_image_144dpi_bad.gif)
 
-**96 dpi** <-------->  **144 dpi (150%)**
+&nbsp;&emsp;**96 dpi**&emsp;&emsp;  **144 dpi (150%)**
 
 To improve the quality at higher dpi settings, you can specify additional images for each command for different dpi settings. Common dpi settings are 96 dpi (default), 120 dpi (125%), 144 dpi (150%) and 192 dpi (200%). The image sizes for small and large images for these resolutions are:
 **DPI 	Small Image 	Large Image**
@@ -65,7 +65,7 @@ The WordPad template uses additional images for all these resolutions. As a resu
 
 ![Screenshot](https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_image_144dpi_bad.gif) ![Screenshot](https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_image_144dpi_good.gif)
 
-**144 dpi with scaling**  **144 dpi with additional images**
+**144 dpi with scaling** | **144 dpi with additional images**
 
 **Important:** the ribbon will only show the higher resolution images if your Delphi application is High-DPI aware. By default, Delphi applications are not DPI aware. To make them DPI aware, you need to modify the application manifest. The easiest way to do this with the Ribbon Framework for Delphi is like this:
 
