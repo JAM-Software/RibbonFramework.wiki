@@ -14,10 +14,9 @@ You should follow these steps when you create a new Delphi project that uses a W
       *  Go the the Application page.
       *  Uncheck "Enable runtime themes". Don't worry, your application will still be theme-aware because we will use a custom manifest.
       *  Choose "Project | Add to project...".
-      *  In the File Open dialog box, choose the "Resource file (*.rc)" file type.
-      *  Open the file "UIRibbon.rc" in the Lib directory of the Ribbon Framework.
-  * Add the units **UIRibbon, UIRibbonForm** and **UIRibbonCommands** to the **uses**-clause of the main form.
-  * Derive your main form from TUIRibbonForm (instead of TForm).
+      *  Open the file .PAS file which is named equally to your .XML file
+  
+  * Drop the TUIRibbon control from your RAD Studio toolbox on your main form.
   * In the **implementation** section of the unit, add the ribbon resource that was created by the Ribbon Designer. If you have been following along, this resource file would be called **RibbonMarkup.res** in the **Ribbon** subdirectory.
 
 The source code of the main form should now look similar to this:
