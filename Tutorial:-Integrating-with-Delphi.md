@@ -61,7 +61,7 @@ By deriving your main form from TUIRibbonForm, it will automatically take care o
    * **RibbonResourceName:** the name of the Ribbon resource as it is stored in the resource file. If you use the Ribbon Designer to design the ribbon, then you don't need to override this method. If you use Microsoft's Ribbon Compiler and specify a custom resource name, then you need to override this method and return that resource name.
    * **RibbonInstance:** the module instance from which to load the Ribbon resource. If you link the resource to the executable (as you usually would), then you don't need to override this method. However, if you compile the Ribbon resource to a separate (resource) DLL, then you need to return the DLL instance from this method. In that case, you must make sure that the DLL instance is valid for the entire duration of the application (that is, do not unload the DLL until you shut down the application).
    * **RibbonLoaded:** this method is called right after the ribbon has been loaded from the resource. You can perform some initialization that depends on the ribbon in this method.
-   * **CommandCreated:** every time the Ribbon Framework creates a command, it calls this method. You can override this method to customize the command or set the event that is fired when the command is executed. We will discuss this in detail in the next page of this tutorial.
+   * **CommandCreated:** every time the Ribbon Framework creates a command, it calls this method. You can override this method to customize the command or set the event that is fired when the command is executed. We will discuss this in detail in the [next page](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Executing-Commands) of this tutorial.
 
 ##TUIRibbon
 
@@ -72,7 +72,7 @@ The ribbon form also has a property names **Ribbon** of type TUIRibbon that prov
    * **Visible:** whether the Ribbon is currently visible. You can hide the Ribbon by setting this property to False.
    * **Minimized:** whether the Ribbon is currently minimized (or collapsed). When the Ribbon is in a minimized state, only the tab headers will be visible. The user can also minimize the ribbon by double clicking on a ribbon tab.
    * **QuickAccessToolbarPosition:** whether the Quick Access Toolbar is displayed above or below the Ribbon.
-   * **Commands:** all the currently created commands for the Ribbon. This is detailed in the next page.
+   * **Commands:** all the currently created commands for the Ribbon. This is detailed in the [next page](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Executing-Commands).
    * **BackgroundColor:** the background color of the Ribbon. This is the main color that the Ribbon Framework will use to colorize the ribbon. You can change it to create a different color theme.
    * **HighlightColor:** the highlight color of the Ribbon. This is the color that is used for highlighted buttons.
    * **TextColor:** the color that is used for text items on the ribbon.
@@ -100,4 +100,4 @@ The **TUIRibbon** class also has a couple of methods that may be of interest:
 
 Now we come to the meat of the application, which is how to access and execute the commands that are available on the Ribbon.
 
-Next: Executing Commands
+[Next: Executing Commands](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Executing-Commands)
