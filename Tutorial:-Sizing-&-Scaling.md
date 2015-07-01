@@ -114,4 +114,4 @@ With this topic about Sizing and Scaling we have completed the Ribbon Design par
 
 Now we are ready to integrate the Ribbon into our Delphi project and start programming!
 
-Next: Integrating with Delphi
+[Next: Integrating with Delphi](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Integrating-with-Delphi)
