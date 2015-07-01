@@ -51,4 +51,4 @@ You would just add a tab group to the "Contextual Tabs" node, and than you would
 
 We will finish the Ribbon Design section with the most complicated subject: controlling sizing and scaling behavior of the ribbon. This will take a little getting used to, but when you get the hang of it, it can greatly improve user experience.
 
-Next: Sizing & Scaling
+Next: [Sizing & Scaling](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Sizing-&-Scaling)
