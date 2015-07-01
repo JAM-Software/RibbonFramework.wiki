@@ -1,24 +1,30 @@
-# Windows Ribbon Framework for Delphi #
+#Windows Ribbon Tutorial
 
-This Delphi library allows Delphi developers to use of the Windows Ribbon Framework in their Delphi applications. This library uses the native Windows library to implement the Ribbon functionality. It does not emulate the Ribbon user interface like other Delphi component sets do (or Delphi's built-in Ribbon emulation components).
+This tutorial will show you how to create a Ribbon application similar to WordPad. You will learn how to design the ribbon using the Ribbon Designer and how to hook it up to your application.
 
-The [Windows Ribbon Framework](http://msdn.microsoft.com/en-us/library/dd371191(v=VS.85).aspx) is the new User Interface library introduced with Windows 7, but is also available for Vista users through the [Vista Platform Update](http://support.microsoft.com/kb/971644) (which is installed through regular Windows updates and so present on most Vista and Server 2008 machines). This library allows you to create ribbon applications similar to Office 2010. In fact, the WordPad and Paint accessories that ships with Windows 7 and later use the Ribbon framework, also the [Microsoft Movie Maker](http://windows.microsoft.com/en-us/windows-live/movie-maker) shipped with the Live Essentials Addon.
+Before you start the tutorial, you may want to browse through the [MSDN documentation for the Windows Ribbon Framework](http://msdn.microsoft.com/en-us/library/dd371191(v=VS.85).aspx). This will give you some insights into the philosophy behind this framework. You can skip over the parts the discuss the XML format and the C++ APIs. These details will be handled by the Ribbon Designer and the Delphi Ribbon Class Library respectively.
 
-![Screenshot](https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_ribbon.gif)
+You should have downloaded and unpacked the "[Windows Ribbon Framework for Delphi](http://bilsen.com/windowsribbon/index.shtml)". The library contains the following directories:
 
-This had the advantage that your ribbon will always look and behave exactly as Microsoft intended it. This also makes it easier to take advantage of improvements that Microsoft will make to the Ribbon Framework in the future. A further advantage is that you can use this library in open source projects since it does not depend on commercial third party libraries.
+  * **Designer:** this directory contains the source code for Ribbon Designer.
+  * **Designer\Bin:** this directory contains the pre-compiled version of the Ribbon Designer. Just start RibbonDesigner.exe to launch it. This directory also contains the Microsoft Ribbon Compiler (UICC.exe and UICCDLL.dll). These files are used by the Ribbon Designer to compile a Ribbon XML file to a binary format that can be linked to your executable as a resource.
+  * **Lib:** this directory contains the source code for the Windows Ribbon Framework for Delphi. You should add this directory to your Library Path in Delphi to make it available to all your Delphi projects. Alternatively, you can add this directory to the Search Path of individual Delphi projects to make the library only available to those projects.
+  * **Samples:** this directory contains some sample applications that show how to work with the ribbon framework.
+  * **Samples\Low Level:** contains Delphi translations of the ribbon samples that come with the [Windows 7 SDK](http://msdn.microsoft.com/en-us/windows/bb980924). These applications use the Microsoft Ribbon APIs directly to implement the ribbon functionality.
+  * **Samples\Medium Level:** contains the same samples, but using the Delphi Ribbon Class Library instead of the MS Ribbon API. This approach should be more familiar to Delphi developers and cuts the amount of code needed to implement a ribbon by more than half. This directory also contains a Text Pad example, which shows how to create a WordPad-like application. This tutorial will show you how to create this application.
 
-There are also some disadvantages though. The most notable one is that applications using the Windows Ribbon Framework will only display a ribbon when running on Windows 7 or later, or on Windows Vista with the Platform Update. If your application needs to support older Windows versions too, then you will also need to provide an additional "traditional" user interface, for example consisting of menus and toolbars.
+Now you are ready to start the tutorial, which involves the following steps:
 
-Also, the method for creating Ribbon User Interfaces may be unfamiliar to Delphi developers: a Ribbon User Interface is completely defined in XML (not unlike XAML). There is no way to create ribbon controls at run-time, which also means that there is no way to design a ribbon visually in Delphi. A special designer appplication however ships with these components, it will create the XML for you.
+  * [Design the ribbon using the Ribbon Designer.](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Design-Ribbon)
+  * [Specify Ribbon Commands.](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Specify-Commands)
+  * [Designing Ribbon Views.](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Designing-Ribbon-Views)
+  * [Ribbon Tabs.](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Ribbon-Tabs)
+  * [Context Popups.](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Context-Popups)
+  * [Other Ribbon Features.](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Other-Ribbon-Features)
+  * [Sizing & Scaling.](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Sizing-&-Scaling)  
+  * [Integrating with Delphi.](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Integrating-with-Delphi)
+  * [Executing Commands.](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Executing-Commands)
+  * [Other Command Types.](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Other-Command-Types)
+  * [Working with Galleries.](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Working-with-Galleries)
 
-## Features ##
-
-This Delphi library is much more than a simple header translation. It has the following features:
-
-  * Complete translation of the UI Ribbon header files. You can use these for low-level access to the Ribbon API. Although you probably won't need this because the library comes with a class library that is much easier to use.
-  * A class library that provides higher-level access to the Ribbon API. This makes working with the Ribbon API much easier and takes care of most of the nasty implementation details.
-  * Delphi-versions of the UI Ribbon Samples from the Windows SDK. There are low-level versions of these samples that use the Ribbon API directly, as well as medium-level versions that use the Delphi Ribbon class library. You will see that it takes much less code when you use the class library.
-  * A feature-complete semi-visual Ribbon Designer. This application lets you create the Ribbon XML files without needing to write XML. You can completely design and test the ribbon in this application. It will also compile the Ribbon to a resource file and create Delphi source files with the constants you need to access the ribbon commands.
-  * The Ribbon Designer comes with a WordPad template that lets you quickly create a Ribbon that looks virtually identical to the WordPad accessory that comes with Windows 7.
-
+[Next: Design the ribbon using the Ribbon Designer.](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Design-Ribbon)
