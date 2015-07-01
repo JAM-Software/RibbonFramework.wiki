@@ -9,45 +9,16 @@ You should follow these steps when you create a new Delphi project that uses a W
   1. Make sure you have Build (Ctrl+F9) or Previewed (F9) the ribbon in the Ribbon Designer. This will make sure that all the necessary resource files are up-to-date.
   *  In Delphi, create a new **VCL Forms Application** as you normally would. Save it in the project directory that you created when you designed the Ribbon. In our case, we saved the ribbon files in the directory "C:\Projects\TextPad\Ribbon", so we need to save our Delphi project in "C:\Projects\TextPad".
   * If you haven't set the Delphi Library Path to include the Ribbon Framework directory, then make sure you add the Lib directory from the download to the project's search path (using Project | Options | Delphi Compiler | Search Path).
-  * Make the application High-DPI aware, so it will look better when the user increases the resolution in Windows. This will make sure that text stays sharp and that the additional high-resolution images we provided with the Ribbon will be used when needed:
+  * Make the application High-DPI aware, so it will look better when the user increases the resolution in Windows. This will make sure that text stays sharp and that the additional high-resolution images we provided with the Ribbon will be used when needed. This step is optional but recommended:
       1. Go to "Project | Options".
       *  Go the the Application page.
       *  Uncheck "Enable runtime themes". Don't worry, your application will still be theme-aware because we will use a custom manifest.
       *  Choose "Project | Add to project...".
-      *  Open the file .PAS file which is named equally to your .XML file
+      *  In the File Open dialog box, choose the "Resource file (*.rc)" file type.
+      *  Open the file "UIRibbon.rc" in the Lib directory of the Ribbon Framework.
   
   * Drop the TUIRibbon control from your RAD Studio toolbox on your main form.
-  * In the **implementation** section of the unit, add the ribbon resource that was created by the Ribbon Designer. If you have been following along, this resource file would be called **RibbonMarkup.res** in the **Ribbon** subdirectory.
-
-The source code of the main form should now look similar to this:
-###Main Form
-```Delphi
-01	unit FMain;  
-02	 
-03	interface  
-04	 
-05	uses  
-06	  Windows, Messages, SysUtils, Variants, Classes, Graphics, Controls, Forms,  
-07	  Dialogs, UIRibbon, UIRibbonForm, UIRibbonCommands;  
-08	 
-09	type  
-10	  TFormMain = class(TUIRibbonForm)  
-11	  private  
-12	    { Private declarations }  
-13	  public  
-14	    { Public declarations }  
-15	  end;  
-16	  
-17	var  
-18	  FormMain: TFormMain;  
-19	 
-20	implementation  
-21	 
-22	{$R *.dfm}  
-23	{$R 'Ribbon\RibbonMarkup.res'}  
-24	 
-25	end.
-```
+  * Add the .PAS file created by the Ribbon Designed to the uses of your form. It is named equally to the XML file in which you saved the ribbon design.
 
 You should now be able to compile and run the application. If you followed the steps above, the main form will show the ribbon at the top:
 
