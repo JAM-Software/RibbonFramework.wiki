@@ -22,4 +22,4 @@ In your Delphi application, you cannot show a mini toolbar or context menu; you 
 
 Next we will look into the Application Menu, Quick Access Toolbar, Contextual Tabs and the Help button.
 
-Next: Other Ribbon Features	
+[Next: Other Ribbon Features](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Other-Ribbon-Features)	
