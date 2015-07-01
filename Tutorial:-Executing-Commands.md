@@ -23,7 +23,7 @@ All commands derive from the abstract base class **TUICommand**, which has the f
 
 *: These properties are **not** initialized when the command is created, because the Ribbon Framework doesn't provide this information. So initially, these properties will be empty. You can change these properties however, and once you have done so, reading the property will return the new value.
 
-The Image properties are of type **TUIImage**. This class allows you to load images from BMP or PNG files or resources. This will be discussed later when we populate the List Style gallery.
+The Image properties are of type **TUIImage**. This class allows you to load images from BMP or PNG files or resources. This will be discussed later when we [populate the List Style gallery](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Working-with-Galleries).
 
 Every command in a ribbon application is of a type derived from TUICommand. The actual command class that is used depends on how the command is used by the ribbon (whether it is used as a button, a font control, a check box etc.). These are all the command classes and the controls they are used for:
 
@@ -193,4 +193,4 @@ In many cases, you do not care about the value of the Verb field, and you can im
 ```
 Next we will look at some other command types.
 
-Next: Other Command Types
+[Next: Other Command Types](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Other-Command-Types)
