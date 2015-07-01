@@ -118,7 +118,7 @@ Used for the list of recent items (usually recent files) in the Application Menu
    * **Description:** longer description of the item as it appears in the tooltip for the item (for example, the full path of the file).
    * **Pinned:** a boolean indicating whether the item is pinned to the Application Menu (if the Application Menu is authored to allow pinning).
 
-Once you add an item to the collection, the collection becomes owner of the item, so you shouldn't free it yourself. We will talk a bit more about collections on the next page.
+Once you add an item to the collection, the collection becomes owner of the item, so you shouldn't free it yourself. We will talk a bit more about collections on the [next page](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Working-with-Galleries).
 
 The **TUICommandRecentItems** class also has an **OnSelect** event which is fired when the user selects a recent item from the list.
 
@@ -134,4 +134,4 @@ This command type does not expose any events.
 
 We will conclude this tutorial by looking at galleries in more detail.
 
-Next: Working with Galleries
+[Next: Working with Galleries](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Working-with-Galleries)
