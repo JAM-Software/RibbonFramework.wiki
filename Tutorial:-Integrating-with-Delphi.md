@@ -24,19 +24,11 @@ You should now be able to compile and run the application. If you followed the s
 
 ![Screenshot](https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_mainform.gif)
 
-##The Ribbon Form
-
-By deriving your main form from TUIRibbonForm, it will automatically take care of loading the ribbon from the resource file and displaying it. TUIRibbonForm has 4 virtual methods you may want to override:
-
-   * **RibbonResourceName:** the name of the Ribbon resource as it is stored in the resource file. If you use the Ribbon Designer to design the ribbon, then you don't need to override this method. If you use Microsoft's Ribbon Compiler and specify a custom resource name, then you need to override this method and return that resource name.
-   * **RibbonInstance:** the module instance from which to load the Ribbon resource. If you link the resource to the executable (as you usually would), then you don't need to override this method. However, if you compile the Ribbon resource to a separate (resource) DLL, then you need to return the DLL instance from this method. In that case, you must make sure that the DLL instance is valid for the entire duration of the application (that is, do not unload the DLL until you shut down the application).
-   * **RibbonLoaded:** this method is called right after the ribbon has been loaded from the resource. You can perform some initialization that depends on the ribbon in this method.
-   * **CommandCreated:** every time the Ribbon Framework creates a command, it calls this method. You can override this method to customize the command or set the event that is fired when the command is executed. We will discuss this in detail in the [next page](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Executing-Commands) of this tutorial.
-
 ##TUIRibbon
 
-The ribbon form also has a property names **Ribbon** of type TUIRibbon that provides access to the ribbon. This object has the following properties:
+The TUIRibbon control can be dropped on any VCL form. It works as a placeholder for the ribbon, it cannot show a preview for technical reasons. This control has the following properties:
 
+   * **ResourceName:** the name of the Ribbon resource as it is stored in the resource file. If you use the Ribbon Designer to design the ribbon, then you don't need to override this method. If you use Microsoft's Ribbon Compiler and specify a custom resource name, then you need to override this method and return that resource name.
    * **Available:** whether the UI Ribbon Framework is available on the system. If not (because the application is running on an older Windows version), then you will need to provide an alternative user interface.
    * **Height:** the current visible height of the Ribbon. You can use this property for laying out controls on the ribbon form. However, it is usually easier to place a single control (like a **TPanel**) on the form and setting its **Align** property to **alClient**. Place your other controls on this panel, and the layout will automatically be taken care of.
    * **Visible:** whether the Ribbon is currently visible. You can hide the Ribbon by setting this property to False.
@@ -48,6 +40,8 @@ The ribbon form also has a property names **Ribbon** of type TUIRibbon that prov
    * **TextColor:** the color that is used for text items on the ribbon.
    * **BackgroundHsbColor, HighlightHsbColor, TextHsbColor:** the same 3 colors, but in HSB (Hue, Saturation, Brightness) format. This color format might be easier to use if you want to individually adjust the Hue, Saturation or Brightness value of the color.
    * **Framework:** a handle to the low-level **IUIFramework** interface for direct access to the Ribbon API. You usually don't need to use this property if you use the Delphi Ribbon Class Library.
+   * **OnLoaded:** this event is fired right after the ribbon has been loaded from the resource. You can perform some initialization that depends on the ribbon in this method.
+   * **OnCommandCreated:** every time the Ribbon Framework creates a command, this event is fired. You can use this event to customize the command or set the event that is fired when the command is executed. We will discuss this in detail in the [next page](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Executing-Commands) of this tutorial.
 
 The TextPad sample application uses the **BackgroundColor** property to set the background color of the entire form to a slightly darker version of the ribbon background color:
 ###Using TUIRibbon.BackgroundColor
