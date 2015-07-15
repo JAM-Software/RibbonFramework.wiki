@@ -74,7 +74,7 @@ For command line usage, we provide a shell script which does the same job as the
 
 `powershell -f "Generate.Ribbon.Markup.pas.ps1" "My.Ribbon.Markup.xml"`
 
-As a second optional parameter you can supply the resource name of the ribbon in the RES-file. If omitted, the name will be `APPLICATION_RIBBON`.
+As a second optional parameter you can supply the resource name of the ribbon in the RES-file. If omitted, the name will be `APPLICATION_RIBBON`. The Powershell script required the Windows 7 or Windows 8 SDK to be installed or the UICC.EXE and UICCDLL.DLL in the same folder as the PowerShell script.
 
 Now we come to the meat of the application, which is how to access and execute the commands that are available on the Ribbon.
 
