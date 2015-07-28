@@ -2,7 +2,7 @@
 
 Start the Ribbon Designer by executing the "Designer\Bin\RibbonDesigner.exe" application in the directory where you extracted the Windows Ribbon Framework for Delphi.
 
-  * **Note:** The Ribbon Designer requires 3 third party tools for compiling and previewing the ribbon. These are the Microsoft Ribbon Compiler (UICC.exe), the Microsoft Resource Compiler (RC.exe) and the Delphi Command Line Compiler (DCC32.exe). The Ribbon Compiler comes with the [Windows 7 SDK](http://msdn.microsoft.com/en-us/windows/bb980924), but a version is also included in the Ribbon Designer directory. The Resource Compiler and Delphi Command Line Compiler come with Delphi 2010 and later. So you need to have Delphi installed. The Ribbon Designer should find these tools automatically on startup. However, if it fails to do so, it will show the Settings dialog box where you can specify the location of these tools manually.
+  * **Note:** The Ribbon Designer requires 3 third party tools for compiling and previewing the ribbon. These are the Microsoft Ribbon Compiler (UICC.exe), the Microsoft Resource Compiler (RC.exe) and the Delphi Command Line Compiler (DCC32.exe). The Ribbon Compiler comes with the [Windows 7 SDK](http://msdn.microsoft.com/en-us/windows/bb980924) and the Windows 8.1 SDK included in Visual studio 2013 and later. The Resource Compiler and Delphi Command Line Compiler come with Delphi 2010 and later. So you need to have Delphi installed. The Ribbon Designer should find these tools automatically on startup. However, if it fails to do so, it will show the Settings dialog box where you can specify the location of these tools manually.
 
 ### Create a new project
 
@@ -26,16 +26,15 @@ The main area of the screen is divided into 3 tabs:
 
 ###Preview the Ribbon
 
-Before we get into the details, lets build and preview the project. Choose "Project | Preview (F9)" or click the Preview button on the toolbar. The Ribbon Designer will now perform the following steps:
+Before we get into the details, lets build and preview the project. Choose "Project | Preview (F9)" or click the Preview button on the toolbar. The Ribbon Designer will save the ribbon project to an XML file and call the included PowerShell script, which performs the following steps:
 
-  1. Save the ribbon project to an XML file (RibbonMarkup.xml in this example).
-  * Call the Microsoft Ribbon Compiler (UICC.exe) to compile this XML file into a binary version (RibbonMarkup.bml), a header file (RibbonMarkup.h) and a resource script file (RibbonMarkup.rc).
+  1. Call the Microsoft Ribbon Compiler (UICC.exe) to compile this XML file into a binary version (RibbonMarkup.bml), a header file (RibbonMarkup.h) and a resource script file (RibbonMarkup.rc).
   * Call the Microsoft Resource Compiler (RC.exe) to compile the BML file and all related images files into a resource file (RibbonMarkup.res).
   * Convert the generated header file (RibbonMarkup.h) to a Pascal file (RibbonMarkup.pas). This file will be used later in you Delphi project to access the ribbon commands.
   * Create a Delphi project file for a DLL project containing the resource file (RibbonMarkup.dpr).
   * Call the Delphi Command Line Compiler (DCC32.exe) to compile the Delphi project into a resource DLL (RibbonMarkup.dll).
 
-The output of these processes will be shown at the bottom of the screen in the Output window. If all steps succeed, the Ribbon Designer will open the generated DLL and use it to create a preview form:
+The output of these processes will be shown at the bottom of the screen in the Output window. The DLL will not be necessary for your project, it is just needed for showing the preview. If all steps succeed, the Ribbon Designer will open the generated DLL and use it to create a preview form:
 
 ![Screenshot](https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_preview.gif)
 
