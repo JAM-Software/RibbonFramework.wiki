@@ -9,14 +9,15 @@ You should follow these steps when you create a new Delphi project that uses a W
   1. Make sure you have Build (Ctrl+F9) or Previewed (F9) the ribbon in the Ribbon Designer. This will make sure that all the necessary resource files are up-to-date.
   *  In Delphi, create a new **VCL Forms Application** as you normally would. Save it in the project directory that you created when you designed the Ribbon. In our case, we saved the ribbon files in the directory "C:\Projects\TextPad\Ribbon", so we need to save our Delphi project in "C:\Projects\TextPad".
   * If you haven't set the Delphi Library Path to include the Ribbon Framework directory, then make sure you add the Lib directory from the download to the project's search path (using Project | Options | Delphi Compiler | Search Path).
-  * Make the application High-DPI aware, so it will look better when the user increases the resolution in Windows. This will make sure that text stays sharp and that the additional high-resolution images we provided with the Ribbon will be used when needed. This step is optional but recommended:
+  * Make the application High-DPI aware, so it will look better when the user increases the resolution in Windows. This will make sure that text stays sharp and that the additional high-resolution images we provided with the Ribbon will be used when needed. This step is optional but recommended for RAD Studio XE3 - XE8:
       1. Go to "Project | Options".
       *  Go the the Application page.
       *  Uncheck "Enable runtime themes". Don't worry, your application will still be theme-aware because we will use a custom manifest.
       *  Choose "Project | Add to project...".
       *  In the File Open dialog box, choose the "Resource file (*.rc)" file type.
       *  Open the file "UIRibbon.rc" in the Lib directory of the Ribbon Framework.
-  
+    
+    In Delphi 10 Seattle and higher, use the integrated support for high dpi awareness at "Project | Options | Application"
   * Drop the TUIRibbon control from your RAD Studio toolbox on your main form.
   * Add the .PAS file created by the Ribbon Designed to the uses of your form. It is named equally to the XML file in which you saved the ribbon design.
 
