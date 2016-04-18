@@ -23,7 +23,7 @@ You can also use the right-click menu or keyboard shortcuts (Shift+Ctrl+Ins, Ctr
 Each command has the following properties:
 
 ![Screenshot](https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_command_properties.gif)
-  * **Name:** each command must have a unique name, which must be a valid Pascal identifier. This name is later used to connect the command to an equally named VCL action.
+  * **Name:** each command must have a unique name, which must be a valid Pascal identifier. This name is later used to connect the command to an equally named VCL action, unless you specify a value for **Symbol** (see below).
   * **Caption:** this is the caption of the command as it will appear on the ribbon or context popups. You can optionally specify an **ID** and **Symbol** for the caption. The **ID** will be a numeric identifier for the string resource for this caption in the resource file. Similarly, the **Symbol** will be the name of the constant used for this identifier. For Delphi applications, you usually don't need to specify these values and you can leave them empty.
   * **Description:** a longer description of the command. This description is only used when the command is used in the right side of the application menu:
 
