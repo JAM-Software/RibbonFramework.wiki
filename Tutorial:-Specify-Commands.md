@@ -23,7 +23,7 @@ You can also use the right-click menu or keyboard shortcuts (Shift+Ctrl+Ins, Ctr
 Each command has the following properties:
 
 ![Screenshot](https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_command_properties.gif)
-  * **Name:** each command must have a unique name, which must be a valid Pascal identifier. This name is later used to connect controls to commands. Unless you also specify a **Symbol**, this name will also be used for a Delphi constant you will use to access this command.
+  * **Name:** each command must have a unique name, which must be a valid Pascal identifier. This name is later used to connect the command to an equally named VCL action.
   * **Caption:** this is the caption of the command as it will appear on the ribbon or context popups. You can optionally specify an **ID** and **Symbol** for the caption. The **ID** will be a numeric identifier for the string resource for this caption in the resource file. Similarly, the **Symbol** will be the name of the constant used for this identifier. For Delphi applications, you usually don't need to specify these values and you can leave them empty.
   * **Description:** a longer description of the command. This description is only used when the command is used in the right side of the application menu:
 
@@ -39,7 +39,7 @@ In this example, the **Caption** of the highlighted command on the right is "&Ri
 ![Screenshot](https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_command_description.gif)
 
 The Ribbon Framework will automatically apply keytips to every command. However, if you want more control over the keytips used, you can specify them yourself. A keytip is not limited to a single character.
-  * **Symbol:** the name of the Delphi constant that will be generated for this command. If you do not specify this, the **Name** property will be used.
+  * **Symbol:** the name of the Delphi action to that this command will be mapped. If you do not specify this, the **Name** property will be used.
   * **Comment:** this comment is placed in the Pascal file after the constant for this command. It is used for no other purposes.
 
 ###Command Images
