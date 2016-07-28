@@ -117,6 +117,44 @@ As you can see, we create a **TUIGalleryCollectionItem** object for each item. W
 
 Also, as soon as you add the item to the **Items** collection, the collection becomes owner of the item. So you shouldn't free the items yourself.
 
+##Dynamic dropdown menus
+
+Drop down list are usually filled with content at design time. However, you might want to add the list items dynamically, at runtime. The ribbon framework offers a special type of action and a set of operations, that you can call for that.
+The following steps describe how to create such an action and how to add items to the drop down list at runtime:
+
+1.	Create a new Standard action of type TRibbonCollectionAction.
+2.	Add a command that connects to this action, in your ribbon markup xml file.
+3.	Add a gallery item, such as drop down gallery, or split button gallery, to your layout and use the previously created command for this view item.
+4.	You can now add items to this drop down menu dynamically, simply by adding actions to the TRibbonCollectionAction, which we defined previously.
+
+Example:
+```Delphi
+01	procedure TFormMain.CreateDynamicRibbonDropDown;
+02	var
+03		myCustomAction: TAction;
+04	begin
+04		myCustomAction := TAction.Create(Self);
+05		myCustomAction.OnExecute := MyCustomActionExecute;
+06		myCustomAction.OnUpdate  := MyCustomActionActionUpdate;
+07		myCustomAction.Caption := 'This is a custom action';
+08		myCustomAction.Hint := 'This is a hint';
+09		DynamicDropDownAction.Add(myCustomAction, ‘Custom Actions’);
+10	end;
+```
+
+
+The first parameter of TRibbonCollectionAction.Add() assigns the action. It automatically uses the caption, the hint, and the icon that is assigned to this action and adds it to the ribbon gallery item.
+The second, optional parameter, allows you to define a category for your action. Multiple actions can be grouped into separate categories, which will use the caption that is defined via this parameter.
+
+### Using a TPopupMenu:
+
+It is also possible to combine a collection type ribbon with a Delphi TPopupMenu. Items that exist in the popup list will automatically be populated to the ribbon collection.
+
+To achieve this, you can use the class TRibbonPopupMenuAction. TRibbonPopupMenuAction is a subclass of TRibbonCollectionAction and will automatically handle the creation of the collection items. All you need to do is to assign the “Menu” property of the action.
+
+All changes to the menu, such as the addition or removal of menu items, will be populated to the ribbon collection automatically.
+
+
 ###Good Luck!
 
 This concludes the tutorial. Check out the TextPad sample application if you need some more implementation details. It is not a complete WordPad clone but it will provide some insights into how the Ribbon is used.
