@@ -1,4 +1,4 @@
-#Sizing & Scaling
+# Sizing & Scaling
 
 We will finish the Ribbon Design section of this tutorial with the sizing and scaling rules you can specify for the ribbon. Specifying proper sizing and scaling policies for the ribbon can be the most tricky part of the design process, but it pays off with a better user experience.
 
@@ -11,7 +11,7 @@ Size Definitions and Scaling Policies determine how the ribbon behaves when the 
 
 Each tab has a scaling policy, which determines the size at which each group is displayed.
 
-##Scaling Policies
+## Scaling Policies
 
 If you don't specify a scaling policy for a tab, each group will be displayed in the largest layout possible. If the groups will not fit on the ribbon, scroll buttons will appear:
 
@@ -42,7 +42,7 @@ The Scaling Policy nodes are evaluated from top to bottom. Again, for each node 
 
 The appearance of the Large, Medium and Small sizes depends on the Size Definition for the group.
 
-#Size Definitions
+# Size Definitions
 
 We now know how the Ribbon Framework will scale groups from Large to Medium to Small sizes. But what does Large, Medium and Small mean? This depends on the **Size Definition** you specify for a group. Each group **must** have a size definition which determines the layout of the controls in the group in Large, Medium and Small mode. You can set the size definition by selecting the Group node in the tree view and changing the **Size Definition** property:
 
@@ -59,7 +59,7 @@ The Windows Ribbon Framework comes with a selection of predefined size definitio
 
 There are many other predefined size definitions. Some of them also support optional controls (instead of the required controls in the examples above). You will find detailed information about these size definitions in the [MSDN Documentation](https://msdn.microsoft.com/en-us/library/dd316927%28VS.85%29.aspx).
 
-##Custom Size Definitions
+## Custom Size Definitions
 
 If the predefined size definitions don't fit your needs, or you want more control over the control layout within a group, then you need to define Custom Size Definitions. In WordPad, the **Paragraph** group uses a custom size definition:
 
@@ -77,7 +77,7 @@ The group displays 2 rows, containing 8 controls total, grouped into 5 groups:
 
 There are two ways to create a Custom Size Definition. The first way is to define it at the Ribbon level (under the "Ribbon | Size Definitions" node in the tree view. With this method, you can reuse the same size definition for multiple groups. The second way is to define the size definition directly at the group level. In that case, the size definition will only apply to that group.
 
-##Ribbon-Level Custom Size Definitions
+## Ribbon-Level Custom Size Definitions
 
 For the **Paragraph** group example, we will create the size definition at the Ribbon level (even though we will not reuse it). The tree for this size definition for Large mode looks like this:
 
@@ -105,7 +105,7 @@ This is a simple group with just 2 controls. We will create the size definition 
 
 We don't need to specify a name for this size definition, since we cannot reuse it later. The size definition itself is very simple; it contains just two controls (no Rows or Control Groups).
 
-##Next
+## Next
 
 With this topic about Sizing and Scaling we have completed the Ribbon Design part of this tutorial. You now know everything you need to know to design simple and complicated ribbons. We finish this section with some tips:
 
