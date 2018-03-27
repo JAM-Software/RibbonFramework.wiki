@@ -1,26 +1,27 @@
-#Ribbon Tabs
+# Ribbon Tabs
+
 The WordPad template comes with 3 main tabs: Home, View and Print preview. When you use the tree view in the Ribbon Designer to inspect these tabs, you will find that the Ribbon Framework supports the following types of controls:
 
-##Tabs
+## Tabs
 <img align="left" src="https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_control_tab.gif">
 A ribbon Tab host the ribbon Groups, which host the ribbon Controls. You can only add tabs to the root "Ribbon" node.
 <br><br>
 
-##Groups
+## Groups
 <img align="left" src="https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_control_tab_group.gif">
 A ribbon Tab contains 1 or more groups. A Group contains the actual controls. A group has two additional properties: Size Definition and Custom Size Definition. In one of the following pages of this tutorial will go into the subject of [sizing and scaling](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Sizing-&-Scaling) in detail.
 <br><br>
 
-##Buttons
+## Buttons
 <img align="left" src="https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_control_button.gif">Buttons are the most commonly used controls. They are used for large and small buttons on the ribbon, as well as menu-items in popup menus and the application menu.
 <br><br><br><br>
 
-##Toggle Buttons
+## Toggle Buttons
 <img align="left" src="https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_control_togglebutton.gif">
 Toggle buttonsThese buttons can be toggled on and off. You can use these control for individual toggle buttons (similar to the Bold, Italic and Underline buttons in the Font group of WordPad) as well as for grouped toggle buttons (like the Align Left, Center, Right buttons for paragraph alignment).
 <br><br>
 
-##Drop-Down Buttons
+## Drop-Down Buttons
 <img align="left" src="https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_control_dropdownbutton.gif">A drop-down button will display a drop-down menu when you click on it. To add menu items to the drop-down menu, right-click the button in the tree view and select the type of control you want to add to the drop-down menu. You cannot only add other buttons (or toggle or drop-down buttons), but also checkboxes, drop-down galleries and color pickers and menu groups. All of these will be discussed later below.
 <br><br><br>
 ##Split Buttons
@@ -31,11 +32,11 @@ Toggle buttonsThese buttons can be toggled on and off. You can use these control
 Then, the button will appear in the tree view as a sub-node of the "Button (Top) Item" node.
 To add items to the drop-down menu, right-click the "Items" node.
 
-##Check Boxes
+## Check Boxes
 <img align="left" src="https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_control_checkbox.gif">A Check Box is just what the name suggests.
 <br><br><br><br>
 
-##Combo Boxes
+## Combo Boxes
 <img align="left" src="https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_control_combobox.gif"> Combo Box is similar to a regular Delphi Combo Box. You can specify the following additional properties:
 <br><br><br><br>
 * Editable: whether the user can enter text in the combo box. If not, the user can only select items from the list.
@@ -46,7 +47,7 @@ Note that you cannot specify the items in the combo box here. Those need to be s
 ##Spinners
 <img align="left" src="https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_control_spinner.gif">A spinner allows to user to enter numerical values either through text input or by using the spinner buttons.
 
-##Galleries
+## Galleries
 The Ribbon Framework supports 3 types of galleries: Drop-Down Galleries, Split Button Galleries and In-Ribbon Galleries:
 
 | ![Screenshot](https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_control_dropdowngallery.gif)  | ![Screenshot](https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_control_splitbuttongallery.gif) | ![Screenshot](https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_control_inribbongallery.gif) |
@@ -74,7 +75,7 @@ All galleries have the following additional properties:
   * **Max Columns:** the maximum number of columns that the gallery displays, for example, in the Large group layout drop-down.
   * **Max Rows:** the maximum number of rows for the layout of gallery items.
 
-##Drop-Down Color Pickers
+## Drop-Down Color Pickers
 <img align="left" src="https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_control_dropdowncolorpicker.gif">A Drop-Down Color Picker lets you select a color in a variety of ways. You can select a color from a collection of theme colors, standard colors or highlight colors.
 
 At run-time you can change the colors that are displayed in the Theme colors and Standard colors sections. At run-time, you can also change all the captions and tooltips that are displayed in the drop-down.
@@ -98,7 +99,7 @@ With the Ribbon Designer, you can customize the color picker with the following 
    * **Automatic Color button visible:** whether the "Automatic" option is available.
    * **No Color button visible:** whether the "No color" option is available.
 
-##Font Controls
+## Font Controls
 <img align="left" src="https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_control_font.gif">The Font Control is a ready-to-go collection if ribbon controls that you can use to select font properties. There are two different kinds of font controls. When a font control is added to a popup mini toolbar, it will show up as a limited control where you can just select a font, size and Bold or Italic. When a font control is added to a ribbon, you get a more complete selection of controls.
 
 The following properties are available for both font control types:
@@ -120,7 +121,7 @@ The full-blown font control has these additional properties:
    * **Underline button visible:** whether the Underline button will be available. It is visible by default in all templates. You can only turn it off in the Rich Font template.
    * **Highlight button visible:** whether the Text Highlight Color button will be available. It is visible by default in the Font with Color and Rich Font templates. You can only turn it off in the Rich Font template. It will never be available in the Font Only template.
 
-##Control Groups
+## Control Groups
 <img align="left" src="https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_control_group.gif">Use a Control Group to group multiple similar subcontrols together. For example, in WordPad you could use a control group to group the 4 paragraph alignment buttons together.
 
 With the main ribbon tabs completed, we will look next at Context Popups.
