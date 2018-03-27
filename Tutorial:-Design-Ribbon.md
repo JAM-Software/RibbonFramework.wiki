@@ -24,7 +24,7 @@ The main area of the screen is divided into 3 tabs:
   * **Views:** the views used by the ribbon. A view is a visual representation of a set of commands. These views include the main ribbon as well as any context popups. Views will be explained in detail starting on the page [Designing Ribbon Views.](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Designing-Ribbon-Views)
   * **XML Source:** the XML source of the ribbon document. This is a read-only view of the generated XML. You only need to access this tab if the ribbon compiler generates an error. The Ribbon Designer will try to keep you from generating invalid XML as much as possible. However, the ribbon compiler does more than checking for correctness of XML. Should the ribbon compiler generate errors, then you will see those in the message log at the bottom of the screen. You can use the line number information to locate the error in the XML Source view. See the [MSDN documentation](http://msdn.microsoft.com/en-us/library/dd316918(VS.85).aspx) for a description of the possible errors.
 
-###Preview the Ribbon
+### Preview the Ribbon
 
 Before we get into the details, lets build and preview the project. Choose "Project | Preview (F9)" or click the Preview button on the toolbar. The Ribbon Designer will save the ribbon project to an XML file and call the included PowerShell script, which performs the following steps:
 
