@@ -1,8 +1,8 @@
-#Integrating with Delphi
+#Integrating with Delphi#
 
 Now that we have designed the Ribbon User Interface, it is time to integrate it into a Delphi application. You can start a new Delphi application from scratch using this tutorial, or you can follow along with the medium-level TextPad sample application that comes with the library.
 
-##Starting a new Delphi project
+##Starting a new Delphi project##
 
 You should follow these steps when you create a new Delphi project that uses a Windows Ribbon.
 
@@ -25,7 +25,7 @@ You should now be able to compile and run the application. If you followed the s
 
 ![Screenshot](https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_mainform.gif)
 
-##TUIRibbon
+##TUIRibbon##
 
 The TUIRibbon control can be dropped on any VCL form. It works as a placeholder for the ribbon, it cannot show a preview for technical reasons. This control has the following properties:
 
@@ -63,7 +63,7 @@ The **TUIRibbon** class also has a couple of methods that may be of interest:
    * **SaveSettings:** to save the user-customizable settings to a stream or file. Settings that a user can customize are the state of the Ribbon (Visible and Minimized), the location of the Quick Access Toolbar (above or below the Ribbon) and the items pinned to the Quick Access Toolbar.
    * **LoadSettings:** to load the user-customizable settings previously saved with SaveSettings.
 
-## Command Line
+## Command Line ##
 
 For command line usage in makefiles and on build servers you may call `RibbonDesigner.EXE` with an XML file as first parameter and `/BUILD` as second parameter:
 
