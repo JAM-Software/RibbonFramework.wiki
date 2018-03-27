@@ -43,7 +43,7 @@ The Ribbon Framework will automatically apply keytips to every command. However,
   * **Symbol:** the name of the Delphi action to that this command will be mapped. If you do not specify this, the **Name** property will be used.
   * **Comment:** this comment is placed in the Pascal file after the constant for this command. It is used for no other purposes.
 
-###Command Images
+### Command Images
 
 You can specify up to 4 sets of images for each command. You can specify images for when to command is displayed in Small or in Large mode (for example, as a Small or a Large button on the ribbon). You can also specify additional images for when the Windows is running in High-Contrast mode (again both Small and Large images).
 
