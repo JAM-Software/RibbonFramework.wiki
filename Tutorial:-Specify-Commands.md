@@ -18,7 +18,8 @@ Using the Commands toolbar in the Ribbon Designer, you can add and delete comman
 ![Screenshot](https://raw.githubusercontent.com/TurboPack/RibbonFramework/master/Doc/screenshot_commands_toolbar.gif)
 
 You can also use the right-click menu or keyboard shortcuts (Shift+Ctrl+Ins, Ctrl+Del, Ctrl+Up and Ctrl+Down). When you delete a command, and one or more controls use this command, you will get a warning. Deleting the command will make those controls unusable.
-###Command Properties
+
+### Command Properties
 
 Each command has the following properties:
 
