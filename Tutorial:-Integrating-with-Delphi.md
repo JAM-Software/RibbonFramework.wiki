@@ -1,4 +1,4 @@
-#Integrating with Delphi#
+# Integrating with Delphi
 
 Now that we have designed the Ribbon User Interface, it is time to integrate it into a Delphi application. You can start a new Delphi application from scratch using this tutorial, or you can follow along with the medium-level TextPad sample application that comes with the library.
 
