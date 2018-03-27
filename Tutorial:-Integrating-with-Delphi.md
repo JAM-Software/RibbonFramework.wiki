@@ -77,3 +77,6 @@ If you need even more control, we provide a PowerShell script which performs the
 As a second optional parameter you can supply the resource name of the ribbon in the RES-file. If omitted, the name will be `APPLICATION_RIBBON`. The PowerShell script requires the Windows 7 or Windows 8 SDK to be installed or the UICC.EXE and UICCDLL.DLL in the same folder as the PowerShell script or part of the PATH environment variable. Alternatively you may pass the path to the Folder containing UICC.EXE and RC.EXE as third parameter, but this is optional.
 
 [Next: Executing Commands](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Executing-Commands)
+
+## VCL Styles
+VCL styles do not work well with the Windows Ribbon Framewrok, see [issue #86](https://github.com/TurboPack/RibbonFramework/issues/86). The Windows Ribbon framework is basically an embedded ActiveX control that does some additional magic in the window title, we don't think it can be themed, currently it is themed according to the Windows version on which it is started.
