@@ -2,7 +2,7 @@
 
 Now that we have designed the Ribbon User Interface, it is time to integrate it into a Delphi application. You can start a new Delphi application from scratch using this tutorial, or you can follow along with the medium-level TextPad sample application that comes with the library.
 
-##Starting a new Delphi project##
+## Starting a new Delphi project
 
 You should follow these steps when you create a new Delphi project that uses a Windows Ribbon.
 
