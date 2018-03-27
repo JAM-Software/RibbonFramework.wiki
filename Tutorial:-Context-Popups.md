@@ -1,4 +1,4 @@
-#Context Popups
+# Context Popups
 
 In the Windows Ribbon Framework, a **Context Popup** is a **Context Menu** and/or a **Mini Toolbar** that pops up when the user right-clicks a certain element in the application. A **Context Popup** in a word processing application might look like this:
 
