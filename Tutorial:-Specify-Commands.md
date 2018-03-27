@@ -1,4 +1,4 @@
-#Specifying Ribbon Commands
+# Specifying Ribbon Commands
 
 The Windows Ribbon Framework uses a strict separation between presentation and command logic. This is somewhat similar to how you can separate presentation (Controls) and actions (TActionList and TAction components) in Delphi. The Ribbon Framework takes this a step further: you must specify commands for every action a user can take.
 
