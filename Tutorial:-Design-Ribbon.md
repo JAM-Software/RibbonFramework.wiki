@@ -1,8 +1,8 @@
 # Design the ribbon using the Ribbon Designer 
 
-Start the Ribbon Designer by executing the "Designer\Bin\RibbonDesigner.exe" application in the directory where you extracted the Windows Ribbon Framework for Delphi.
+Start the Ribbon Designer by executing the `Designer\Bin\RibbonDesigner.exe` application in the directory where you extracted the Windows Ribbon Framework for Delphi.
 
-  * **Note:** The Ribbon Designer requires 3 third party tools for compiling and previewing the ribbon. These are the Microsoft Ribbon Compiler (UICC.exe), the Microsoft Resource Compiler (RC.exe) and the Delphi Command Line Compiler (DCC32.exe). The Ribbon Compiler comes with the [Windows 7 SDK](http://msdn.microsoft.com/en-us/windows/bb980924) and the Windows 8.1 SDK included in Visual studio 2013 and later. The Resource Compiler and Delphi Command Line Compiler come with Delphi 2010 and later. So you need to have Delphi installed. The Ribbon Designer should find these tools automatically on startup. However, if it fails to do so, it will show the Settings dialog box where you can specify the location of these tools manually.
+  * **Note:** The Ribbon Designer requires 3 third party tools for compiling and previewing the ribbon. These are the Microsoft Ribbon Compiler (`UICC.exe`), the Microsoft Resource Compiler (`RC.exe`) and the Delphi Command Line Compiler (`DCC32.exe`). The Ribbon Compiler comes with the [Windows 7 SDK](http://msdn.microsoft.com/en-us/windows/bb980924) and the Windows 8.1 SDK included in Visual studio 2013 and later. The Resource Compiler and Delphi Command Line Compiler come with Delphi 2010 and later. So you need to have Delphi installed. The Ribbon Designer should find these tools automatically on startup. However, if it fails to do so, it will show the Settings dialog box where you can specify the location of these tools manually.
 
 ### Create a new project
 
@@ -47,4 +47,4 @@ Not bad for about a minute work. With the preview form, you can test the ribbon 
 
 Now, we will show you how this ribbon has been designed. Close the preview window and go to the next page...
 
-[Next: Specifying Ribbon Commands] (https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Specify-Commands)
+[Next: Specifying Ribbon Commands](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Specify-Commands)
