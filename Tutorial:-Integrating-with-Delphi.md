@@ -79,4 +79,4 @@ As a second optional parameter you can supply the resource name of the ribbon in
 [Next: Executing Commands](https://github.com/TurboPack/RibbonFramework/wiki/Tutorial:-Executing-Commands)
 
 ## VCL Styles
-VCL styles do not work well with the Windows Ribbon Framework, see [issue #86](https://github.com/TurboPack/RibbonFramework/issues/86). The Windows Ribbon framework is basically an embedded ActiveX control that does some additional magic in the window title, we don't think it can be themed, currently it is themed according to the Windows version on which it is started.
+VCL styles do not work well with the Windows Ribbon Framework, see [issue #86](https://github.com/TurboPack/RibbonFramework/issues/86). The Windows Ribbon framework is basically an embedded ActiveX control that does some additional magic in the window title, we don't think it can be themed, currently it is themed according to the Windows version on which it is started. With a light theme you may get acceptable results, in any case you should **set `StyleElements.seBorder`to `False`**.
